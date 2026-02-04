@@ -1,0 +1,1692 @@
+fileFormatVersion: 2
+guid: f15f882d59179455a82b7a79a2673d7d
+timeCreated: 1520999576
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_0
+    21300002: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_1
+    21300004: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_2
+    21300006: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_3
+    21300008: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_4
+    21300010: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_5
+    21300012: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_6
+    21300014: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_7
+    21300016: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_8
+    21300018: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_9
+    21300020: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_10
+    21300022: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_11
+    21300024: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_12
+    21300026: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_13
+    21300028: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_14
+    21300030: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_15
+    21300032: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_16
+    21300034: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_17
+    21300036: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_18
+    21300038: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_19
+    21300040: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_20
+    21300042: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_21
+    21300044: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_22
+    21300046: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_23
+    21300048: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_24
+    21300050: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_25
+    21300052: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_26
+    21300054: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_27
+    21300056: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_28
+    21300058: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_29
+    21300060: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_30
+    21300062: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_31
+    21300064: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_32
+    21300066: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_33
+    21300068: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_34
+    21300070: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_35
+    21300072: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_36
+    21300074: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_37
+    21300076: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_38
+    21300078: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_39
+    21300080: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_40
+    21300082: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_41
+    21300084: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_42
+    21300086: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_43
+    21300088: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_44
+    21300090: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_45
+    21300092: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_46
+    21300094: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_47
+    21300096: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_48
+    21300098: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_49
+    21300100: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_50
+    21300102: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_51
+    21300104: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_52
+    21300106: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_53
+    21300108: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_54
+    21300110: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_55
+    21300112: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_56
+    21300114: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_57
+    21300116: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_58
+    21300118: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_59
+    21300120: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_60
+    21300122: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_61
+    21300124: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_62
+    21300126: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_63
+    21300128: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_64
+    21300130: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_65
+    21300132: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_66
+    21300134: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_67
+    21300136: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_68
+    21300138: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_69
+    21300140: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_70
+    21300142: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_71
+    21300144: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_72
+    21300146: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_73
+    21300148: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_74
+    21300150: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_75
+    21300152: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_76
+    21300154: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_77
+    21300156: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_78
+    21300158: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_79
+    21300160: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_80
+    21300162: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_81
+    21300164: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_82
+    21300166: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_83
+    21300168: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_84
+    21300170: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_85
+    21300172: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_86
+    21300174: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_87
+    21300176: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_88
+    21300178: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_89
+    21300180: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_90
+    21300182: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_91
+    21300184: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_92
+    21300186: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_93
+    21300188: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_94
+    21300190: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_95
+    21300192: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_96
+    21300194: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_97
+    21300196: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_98
+    21300198: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_99
+    21300200: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_100
+    21300202: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_101
+    21300204: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_102
+    21300206: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_103
+    21300208: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_104
+  externalObjects: {}
+  serializedVersion: 4
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -1
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 16
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 768
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 768
+        width: 48
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 768
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_3
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 768
+        width: 48
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_4
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 768
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_5
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 768
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 768
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_7
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 768
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_8
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 768
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_9
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 768
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_10
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 768
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_11
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 768
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 672
+        width: 66
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_13
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 672
+        width: 69
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_14
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 672
+        width: 66
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_15
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 672
+        width: 63
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_16
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 672
+        width: 78
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_17
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 672
+        width: 78
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_18
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 672
+        width: 78
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_19
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 672
+        width: 75
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_20
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 672
+        width: 81
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_21
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 672
+        width: 81
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_22
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 672
+        width: 81
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_23
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 672
+        width: 81
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_24
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 576
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_25
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 576
+        width: 48
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_26
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 576
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_27
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 576
+        width: 48
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_28
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 576
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_29
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 576
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_30
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 576
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_31
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 576
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_32
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 576
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_33
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 576
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_34
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 576
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_35
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 576
+        width: 48
+        height: 84
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_36
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 480
+        width: 66
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 480
+        width: 63
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_38
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 480
+        width: 66
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_39
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 480
+        width: 69
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_40
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 480
+        width: 78
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_41
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 480
+        width: 75
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_42
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 480
+        width: 78
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_43
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 480
+        width: 78
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_44
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 480
+        width: 81
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_45
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 480
+        width: 81
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_46
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 480
+        width: 81
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_47
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 480
+        width: 81
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_48
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_49
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_50
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_51
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_52
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 384
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_53
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 384
+        width: 48
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_54
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_55
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_56
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 384
+        width: 48
+        height: 87
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_57
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 384
+        width: 48
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_58
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_59
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 384
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_60
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 288
+        width: 66
+        height: 72
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_61
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 288
+        width: 63
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_62
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 288
+        width: 63
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_63
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 288
+        width: 60
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_64
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 288
+        width: 78
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_65
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 288
+        width: 75
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_66
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 288
+        width: 66
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_67
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 288
+        width: 66
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_68
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 288
+        width: 81
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_69
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 288
+        width: 78
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_70
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 288
+        width: 69
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_71
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 288
+        width: 69
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_72
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 192
+        width: 60
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_73
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 192
+        width: 60
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_74
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 192
+        width: 60
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_75
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 192
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_76
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 192
+        width: 63
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_77
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 192
+        width: 63
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_78
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 192
+        width: 63
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_79
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 192
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_80
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 192
+        width: 69
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_81
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 192
+        width: 69
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_82
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 192
+        width: 69
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_83
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 192
+        width: 48
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_84
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 96
+        width: 66
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_85
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 96
+        width: 66
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_86
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 96
+        width: 60
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_87
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 96
+        width: 66
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_88
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 96
+        width: 66
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_89
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 96
+        width: 66
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_90
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 96
+        width: 69
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_91
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 96
+        width: 69
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_92
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 96
+        width: 69
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_93
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3
+        width: 78
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_94
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 3
+        width: 63
+        height: 66
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_95
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 3
+        width: 69
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_96
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 12
+        width: 42
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_97
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 3
+        width: 78
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_98
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 3
+        width: 75
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_99
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 3
+        width: 78
+        height: 63
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_100
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 12
+        width: 42
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_101
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 3
+        width: 78
+        height: 78
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_102
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 3
+        width: 78
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_103
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 3
+        width: 81
+        height: 63
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    - serializedVersion: 2
+      name: stardew_valley_shiba_inu__shepherd_mix__husky_pets_by_bouhm-d9vny1e_104
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 12
+        width: 42
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+    outline: []
+    physicsShape: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
